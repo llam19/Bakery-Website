@@ -1,4 +1,4 @@
-# Sweetly Made — bakery website starter
+# Example Name - bakery website 
 
 A responsive, pastel-style static website built with plain HTML, CSS, and JavaScript.
 
@@ -9,13 +9,9 @@ A responsive, pastel-style static website built with plain HTML, CSS, and JavaSc
 - `script.js` — mobile navigation and minimum requested-date validation
 - `success.html` — thank-you page shown after a successful form submission
 
-## Run locally
-
-Open the folder in VS Code. The easiest way to preview it is with the VS Code **Live Server** extension, or open `index.html` directly in your browser.
-
 ## Before launch: customize these placeholders
 
-Search the project for `Sweetly Made`, `[Her Name]`, and `example.com`.
+Search the project for `Sweetly Made`, ``, and `example.com`.
 
 1. Choose the business name and update the page title, logo text, and footer.
 2. Replace `[Her Name]` with her preferred introduction.
