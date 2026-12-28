@@ -1,3 +1,4 @@
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,19 +7,27 @@
   <meta name="description" content="Beautiful custom cakes made with love. Browse the gallery and request a cake for your special occasion.">
   <meta name="theme-color" content="#fff7f5">
   <title>Example Name | Custom Cakes</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Example Name">
       <span class="brand-mark" aria-hidden="true">🍰︎</span>
-      <span><strong>Example Name</strong><small>CAKES & LITTLE TREATS</small></span>
+      <span>
+        <strong>Example Name</strong>
+        <small>CAKES & LITTLE TREATS</small>
+      </span>
     </a>
+
     <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">☰</button>
+
     <nav id="main-nav" class="main-nav">
       <a href="#gallery">Gallery</a>
       <a href="#about">My Story</a>
@@ -28,137 +37,311 @@
   </header>
 
   <main>
+    <!-- HERO SECTION -->
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span></span> BAKED WITH A LITTLE EXTRA LOVE</p>
+
         <h1>A little sweetness<br>for your <em>big moments.</em></h1>
-        <p class="hero-intro">Thoughtful, custom-made cakes for birthdays, celebrations, and all the moments worth making sweet.</p>
+
+        <p class="hero-intro">
+          Thoughtful, custom-made cakes for birthdays, celebrations, and all the moments worth making sweet.
+        </p>
+
         <div class="hero-actions">
           <a class="button button-primary" href="#request">Request a cake <span aria-hidden="true">→</span></a>
           <a class="text-link" href="#gallery">Explore the gallery</a>
         </div>
+
         <div class="hero-note"><span aria-hidden="true">♡</span> Made by hand, made for you.</div>
       </div>
+
       <div class="hero-art">
-          <img
-              src="Images/Graduation_Cake.jpg"
-              alt="Beautiful custom-made graduation cake"
-              class="hero-image"
-          >
+        <img
+          src="Images/Graduation_Cake.jpg"
+          alt="Beautiful custom-made graduation cake"
+          class="hero-image"
+        >
       </div>
     </section>
 
+    <!-- INTRO STRIP -->
     <section class="intro-strip">
-      <p>MADE FOR CELEBRATIONS</p><span>✿</span><p>DESIGNED WITH CARE</p><span>✿</span><p>BAKED FRESH FOR YOU</p>
+      <p>MADE FOR CELEBRATIONS</p>
+      <span>✿</span>
+      <p>DESIGNED WITH CARE</p>
+      <span>✿</span>
+      <p>BAKED FRESH FOR YOU</p>
     </section>
 
+    <!-- CAKE GALLERY -->
     <section class="section-wrap gallery-section" id="gallery">
       <div class="section-heading">
-        <div><p class="eyebrow">A FEW SWEET IDEAS</p><h2>Fresh from the <em>gallery</em></h2></div>
-        <p class="section-description">Every cake is unique. Here are a few examples of the style and details we love.</p>
+        <div>
+          <p class="eyebrow">A FEW SWEET IDEAS</p>
+          <h2>Fresh from the <em>gallery</em></h2>
+        </div>
+
+        <p class="section-description">
+          Every cake is unique. Here are a few examples of the style and details we love.
+        </p>
       </div>
+
       <div class="gallery-grid">
-              <div class="gallery-item">
-                  <img src="Images/30_Cake.jpg" alt="Custom cake design 1">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/Spidey_Cake.jpg" alt="Custom cake design 2">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/22_Cake.PNG" alt="Custom cake design 3">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/Twilight_Cake.jpg" alt="Custom cake design 4">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/Nutty_Cake.jpg" alt="Custom cake design 5">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/Strawberry_Cake.jpg" alt="Custom cake design 6">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/Dome_Cake.jpg" alt="Custom cake design 7">
-              </div>
-              <div class="gallery-item">
-                  <img src="Images/Blueberry_Cake.jpg" alt="Custom cake design 8">
-              </div>
-          </div>
+        <div class="gallery-item">
+          <img src="Images/30_Cake.jpg" alt="Custom 30th birthday cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/Spidey_Cake.jpg" alt="Spider-Man themed custom cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/22_Cake.PNG" alt="Custom 22nd birthday cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/Twilight_Cake.jpg" alt="Twilight themed custom cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/Nutty_Cake.jpg" alt="Custom nutty themed cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/Strawberry_Cake.jpg" alt="Strawberry themed custom cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/Dome_Cake.jpg" alt="Custom dome shaped cake">
+        </div>
+
+        <div class="gallery-item">
+          <img src="Images/Blueberry_Cake.jpg" alt="Blueberry themed custom cake">
+        </div>
       </div>
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="about-section" id="about">
-      <div class="about-art"><div class="about-sticker">♡<small>made with<br>love</small></div><span class="about-emoji">🧁</span></div>
+      <div class="about-art">
+        <div class="about-sticker">♡<small>made with<br>love</small></div>
+        <span class="about-emoji">🧁</span>
+      </div>
+
       <div class="about-copy">
         <p class="eyebrow">A LITTLE ABOUT ME</p>
+
         <h2>Sweet treats,<br><em>personal touches.</em></h2>
-        <p>Hi! I'm Sophia Mendez, the baker behind [Example Name]. I love creating cakes that feel personal, look beautiful, and give people one more reason to celebrate.</p>
-        <p>Whether you have a clear idea or just a little inspiration, I'd love to hear what you're dreaming about and help bring it to life.</p>
-        <a class="text-link" href="#request">Let's make something sweet <span aria-hidden="true">→</span></a>
+
+        <p>
+          Hi! I'm Sophia Mendez, the baker behind [Example Name]. I love creating cakes that feel personal, look beautiful, and give people one more reason to celebrate.
+        </p>
+
+        <p>
+          Whether you have a clear idea or just a little inspiration, I'd love to hear what you're dreaming about and help bring it to life.
+        </p>
+
+        <a class="text-link" href="#request">
+          Let's make something sweet <span aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
 
+    <!-- CAKE REQUEST SECTION -->
     <section class="request-section section-wrap" id="request">
       <div class="request-heading">
         <p class="eyebrow">LET'S MAKE IT A LITTLE SWEETER</p>
+
         <h2>Tell us about your <em>cake idea.</em></h2>
-        <p>Share a few details below. This is a request, not a confirmed order. We'll get back to you to discuss the design, availability, and pricing.</p>
-        <div class="request-note"><span>♡</span> No pressure, just the start of something sweet.</div>
+
+        <p>
+          Share a few details below. This is a request, not a confirmed order. We'll get back to you to discuss the design, availability, and pricing.
+        </p>
+
+        <div class="request-note">
+          <span>♡</span> No pressure, just the start of something sweet.
+        </div>
       </div>
 
-      <!-- Netlify detects this form when the site is deployed. Do not remove the data-netlify attribute. -->
-      <form class="request-form" name="cake-request" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field">
+      <!-- NETLIFY FORM -->
+      <form
+        class="request-form"
+        name="cake-request"
+        method="POST"
+        action="/success.html"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+      >
+        <!-- Required by Netlify -->
         <input type="hidden" name="form-name" value="cake-request">
-        <p class="hidden-field"><label>Leave this empty: <input name="bot-field"></label></p>
+
+        <!-- Spam protection -->
+        <p class="hidden-field">
+          <label>
+            Leave this empty:
+            <input name="bot-field">
+          </label>
+        </p>
+
         <div class="form-row">
-          <label>Your name *<input name="customer-name" autocomplete="name" required placeholder="Your full name"></label>
-          <label>Email address *<input type="email" name="email" autocomplete="email" required placeholder="example@example.com"></label>
+          <label>
+            Your name *
+            <input
+              type="text"
+              name="customer-name"
+              autocomplete="name"
+              required
+              placeholder="Your full name"
+            >
+          </label>
+
+          <label>
+            Email address *
+            <input
+              type="email"
+              name="email"
+              autocomplete="email"
+              required
+              placeholder="example@example.com"
+            >
+          </label>
         </div>
+
         <div class="form-row">
-          <label>Phone number <span class="optional">(optional)</span><input type="tel" name="phone" autocomplete="tel" placeholder="(555) 555-5555"></label>
-          <label>What's the occasion? *
+          <label>
+            Phone number <span class="optional">(optional)</span>
+            <input
+              type="tel"
+              name="phone"
+              autocomplete="tel"
+              placeholder="(555) 555-5555"
+            >
+          </label>
+
+          <label>
+            What's the occasion? *
             <select name="occasion" required>
               <option value="" disabled selected>Choose an occasion</option>
-              <option>Birthday</option><option>Wedding</option><option>Graduation</option><option>Baby shower</option><option>Anniversary</option><option>Just because</option><option>Other</option>
+              <option>Birthday</option>
+              <option>Wedding</option>
+              <option>Graduation</option>
+              <option>Baby shower</option>
+              <option>Anniversary</option>
+              <option>Just because</option>
+              <option>Other</option>
             </select>
           </label>
         </div>
+
         <div class="form-row">
-          <label>When do you need it? *<input type="date" name="needed-by" id="needed-by" required></label>
-          <label>Approximate servings
+          <label>
+            When do you need it? *
+            <input
+              type="date"
+              name="needed-by"
+              id="needed-by"
+              required
+            >
+          </label>
+
+          <label>
+            Approximate servings
             <select name="servings">
-              <option value="">Select if you know</option><option>1–8</option><option>9–15</option><option>16–25</option><option>26–40</option><option>40+</option><option>Not sure yet</option>
+              <option value="">Select if you know</option>
+              <option>1–8</option>
+              <option>9–15</option>
+              <option>16–25</option>
+              <option>26–40</option>
+              <option>40+</option>
+              <option>Not sure yet</option>
             </select>
           </label>
         </div>
+
         <div class="form-row">
-          <label>Preferred flavor <span class="optional">(optional)</span>
-            <input name="flavor" placeholder="e.g. vanilla, chocolate, strawberry">
+          <label>
+            Preferred flavor <span class="optional">(optional)</span>
+            <input
+              type="text"
+              name="flavor"
+              placeholder="e.g. vanilla, chocolate, strawberry"
+            >
           </label>
-          <label>Budget range <span class="optional">(optional)</span>
+
+          <label>
+            Budget range <span class="optional">(optional)</span>
             <select name="budget">
-              <option value="">Prefer to discuss</option><option>Under $50</option><option>$50–$100</option><option>$100–$150</option><option>$150+</option>
+              <option value="">Prefer to discuss</option>
+              <option>Under $50</option>
+              <option>$50–$100</option>
+              <option>$100–$150</option>
+              <option>$150+</option>
             </select>
           </label>
         </div>
-        <label>Tell us about your cake *
-          <textarea name="cake-details" rows="5" required placeholder="Colors, theme, design ideas, writing on the cake, or anything else you'd like us to know..."></textarea>
+
+        <label>
+          Tell us about your cake *
+          <textarea
+            name="cake-details"
+            rows="5"
+            required
+            placeholder="Colors, theme, design ideas, writing on the cake, or anything else you'd like us to know..."
+          ></textarea>
         </label>
-        <label>Inspiration photo link <span class="optional">(optional)</span><input type="url" name="inspiration-link" placeholder="Paste a link to an inspiration photo"></label>
-        <p class="form-disclaimer">By submitting, you agree that we may use these details to respond to your request. Please don't include sensitive personal information. Submitting this form does not confirm an order or guarantee availability.</p>
-        <button class="button button-primary submit-button" type="submit">Send cake request <span aria-hidden="true">→</span></button>
+
+        <label>
+          Inspiration photo link <span class="optional">(optional)</span>
+          <input
+            type="url"
+            name="inspiration-link"
+            placeholder="Paste a link to an inspiration photo"
+          >
+        </label>
+
+        <p class="form-disclaimer">
+          By submitting, you agree that we may use these details to respond to your request. Please don't include sensitive personal information. Submitting this form does not confirm an order or guarantee availability.
+        </p>
+
+        <button class="button button-primary submit-button" type="submit">
+          Send cake request <span aria-hidden="true">→</span>
+        </button>
+
         <p class="required-note">* Required fields</p>
       </form>
     </section>
 
+    <!-- CONTACT SECTION -->
     <section class="contact-section" id="contact">
-      <div><p class="eyebrow">HAVE A QUESTION?</p><h2>Let's talk <em>cake.</em></h2><p>Have a question before requesting? Reach out and say hello.</p></div>
+      <div>
+        <p class="eyebrow">HAVE A QUESTION?</p>
+        <h2>Let's talk <em>cake.</em></h2>
+        <p>Have a question before requesting? Reach out and say hello.</p>
+      </div>
+
       <div class="contact-links">
-        <a href="mailto:sophiammendez85927@gmail.com">✉ <span>Email me</span></a>
-        <a href="https://www.instagram.com/sophia___mendez?evlk=MWI6NTF6dXd3Y2p3eg==" target="_blank" rel="noopener noreferrer">[◉°] <span>Instagram</span></a>
+        <a href="mailto:sophiammendez85927@gmail.com">
+          ✉ <span>Email me</span>
+        </a>
+
+        <a
+          href="https://www.instagram.com/sophia___mendez?evlk=MWI6NTF6dXd3Y2p3eg=="
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          [◉°] <span>Instagram</span>
+        </a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><a class="footer-brand" href="#home">Example Name 🍰︎</a><p>Made with love, one cake at a time.</p><a href="#home">Back to top ↑</a></footer>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">Example Name 🍰︎</a>
+    <p>Made with love, one cake at a time.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 </body>
 </html>
+```
